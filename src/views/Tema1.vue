@@ -1330,7 +1330,7 @@
         .tarjeta.bg-white.p-4
           TarjetaAudio.color-acento-botones(
           texto="<b>Pódcast:</b> Riesgo, amenaza, vulnerabilidad y resiliencia en la gestión del territorio"
-          :audio="require_src('@/assets/actividad/audio/success.mp3')")
+          :audio="require_src('@/assets/curso/temas/t1/21240013_CF01_Podcast.mp3')")
           .indicador--click(v-if="mostrarIndicadorTarjetaAudio")
     
 
